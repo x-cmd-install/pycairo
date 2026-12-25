@@ -24,16 +24,6 @@ x install pycairo
 | CHeader | 498 | 94 | 133 | 4 |
 | Jupyter | 486 | 17 | 92 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5 / 10**
-
-评分最低的几项:
-
-- **Maintained** (4/10) — 5 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 4
-- **Code-Review** (0/10) — Found 1/23 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/pygobject/pycairo>
@@ -58,12 +48,12 @@ x install pycairo
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last180d | 2026-06-27 | 2 | 9 | 0 | 3 | 0 | 15 |
-| 360d | 2025-12-29 | 2 | 10 | 0 | 5 | 0 | 18 |
-| last720d | 2025-01-03 | 4 | 44 | 1 | 9 | 4 | 97 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 1 | 1 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-28 | 2 | 9 | 0 | 3 | 0 | 15 |
+| 360d | 2025-12-30 | 2 | 10 | 0 | 5 | 0 | 18 |
+| last720d | 2025-01-04 | 4 | 44 | 1 | 9 | 4 | 97 |
 
 ## Release 资产
 
@@ -82,4 +72,4 @@ pycairo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:52:06Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:40:38Z._
